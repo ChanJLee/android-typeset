@@ -1,0 +1,27 @@
+Texas Repository License
+
+Scope
+
+These terms apply to the source code, documentation, and other materials in
+this repository that the applicable rights holders have authorized under these
+terms (the Covered Materials). Third-party materials are governed by their
+respective licenses. Separate license grants and rights under applicable law
+take precedence to the extent they authorize a particular use.
+
+Claude access restriction
+
+Claude means Anthropic's Claude models, products, and services, including
+Claude Code and claude.ai. The restriction also applies to third-party tools,
+integrations, and automated crawlers when they use Claude or feed data to it.
+
+Unless the applicable rights holder gives prior written permission, you must
+not use Claude to access, read, retrieve, index, analyze, or otherwise process
+any Covered Materials. You must not provide or enable access to any Covered
+Materials for Claude, whether directly or through another person, tool, or
+service. This restriction applies to all or part of the Covered Materials,
+including excerpts and copies in local checkouts, forks, mirrors, and archives.
+
+Reservation of rights
+
+The applicable rights holders reserve all other rights in the Covered
+Materials.

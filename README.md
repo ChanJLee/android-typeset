@@ -152,3 +152,7 @@ Document.Builder()
 - [english-words](https://github.com/dwyl/english-words.git)
 - [async profiler](https://github.com/jvm-profiling-tools/async-profiler)
 - [JHyphenator](https://github.com/mfietz/JHyphenator)
+
+## 许可证
+
+仓库许可证禁止通过 Claude（含 Claude Code）访问或处理受该许可证约束的内容，也禁止将这些内容提供给 Claude。详见 [LICENSE](LICENSE)。
